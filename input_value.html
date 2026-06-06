@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+<style>
+   .head1{
+     text-align: center;
+     color: bisque;
+   }
+ body{
+   background-color: blueviolet;
+    
+ }
+ .bb{
+   width:200px;
+   height:200px;
+   text-align:left;
+   
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   background-color: brown;
+   margin:auto;
+   border:2px solid yellow;
+   padding: 0%;
+ }
+ .bb p{
+  margin:0%;
+  padding-left: 20px;
+    overflow-wrap: break-word;
+
+   
+ }
+ .kitta h3{
+   margin: 0%;
+   padding-left: 20px;
+ }
+ .kitta input{
+   padding-left: 0px;
+   margin: 0cm;
+   border: 1px solid ;
+ }
+ .jack{
+   margin:0%;
+   border:2px solid green ;
+   padding-top: 5px;
+ }
+ input{
+   margin:0px;
+ }
+</style>
+</head>
+<body>
+  <form action="">
+    <div class="myDiv">
+      <h1 class="head1">To-Do List </h1>
+   </div>
+   <div class="bb">
+     <div class="kitta"> <h3>Tasks:</h3><input type="text" placeholder="Type here" id="input"> 
+      <button type="button" onclick="add()">BTN</button>
+     </div>
+     <p id="output"></p>
+      
+   </div>
+  </form>
+  <script>
+   let output=document.getElementById("output");
+   let input=document.getElementById("input").value;
+   function add(){
+    console.log(input)
+   }
+   
+  </script>
+</body>
+</html>
